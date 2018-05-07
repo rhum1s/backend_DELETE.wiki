@@ -18,6 +18,7 @@ usermod -aG sudo username
 
 
 sudo apt-get install unzip
+sudo chown rhum:root -R /opt
 
 Désactiver l’accès au serveur via l’utilisateur root
 vi /etc/ssh/sshd_config
