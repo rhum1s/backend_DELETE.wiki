@@ -27,3 +27,9 @@ Remplacez le yes par no pour la ligne PermitRootLogin.
 
 
 INSTALLER ET CONFIGURER FAIL2BAN
+
+
+Installation de GIT
+git config --global user.name "testuser"
+git config --global user.email "testuser@example.com"
+git config --list
