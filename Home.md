@@ -16,6 +16,9 @@ adduser username
 usermod -aG sudo username
 
 
+
+sudo apt-get install unzip
+
 Désactiver l’accès au serveur via l’utilisateur root
 vi /etc/ssh/sshd_config
 # Authentication: 
