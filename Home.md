@@ -1,4 +1,6 @@
 TODO
+
+Install UWSGI as a service: https://serverfault.com/questions/775965/wiring-uwsgi-to-work-with-django-and-nginx-on-ubuntu-16-04
 http://terria.io/Documentation/guide/deploying/setting-up-geoserver/
 
 ### TIP - CORS - NGINX
