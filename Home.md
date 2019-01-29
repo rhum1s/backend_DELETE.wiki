@@ -1,5 +1,9 @@
 TODO
 
+Installation de GITEA
+https://luxagraf.net/src/gitea-nginx-postgresql-ubuntu-1804
+
+
 Lien à regarder https://api.gouv.fr/api/api-geo.html
 
 Install UWSGI as a service: https://serverfault.com/questions/775965/wiring-uwsgi-to-work-with-django-and-nginx-on-ubuntu-16-04
